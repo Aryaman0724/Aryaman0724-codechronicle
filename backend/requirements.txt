@@ -1,0 +1,9 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4
+psycopg[binary]==3.3.10
+redis==8.2.0
+tree-sitter==0.27.0
+tree-sitter-python==0.25.0
+httpx==0.29.0
+pytest==9.2.0
